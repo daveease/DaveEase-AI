@@ -1,0 +1,17 @@
+{
+  "name": "daveease-ai",
+  "version": "1.1.0",
+  "private": true,
+  "description": "DaveEase AI frontend and Node.js backend preview",
+  "scripts": {
+    "dev": "node src/server.js",
+    "build": "node scripts/build.js && node --check dist/src/server.js && node --check dist/public/app.js",
+    "start": "node dist/src/server.js",
+    "preview": "node src/server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
